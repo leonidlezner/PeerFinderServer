@@ -22,6 +22,10 @@ _Avoid_: Role
 The **User Type** of the people PeerFinder exists for; the only **User Type** in the first rewrite.
 _Avoid_: Member, frontend user
 
+**Username**:
+A random, unique, unchangeable identifier assigned to a **User** at registration, used only to address their profile. Not chosen or seen as a name.
+_Avoid_: Handle, slug, display name
+
 **Admin**:
 A **User** who only operates the admin backend; an Admin is never a **Peer** and cannot take part in the platform (e.g. join peer groups).
 _Avoid_: Backend user, staff
