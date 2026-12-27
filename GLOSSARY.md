@@ -29,3 +29,27 @@ _Avoid_: Handle, slug, display name
 **Admin**:
 A **User** who only operates the admin backend; an Admin is never a **Peer** and cannot take part in the platform (e.g. join peer groups).
 _Avoid_: Backend user, staff
+
+**Supporter**:
+A **Peer** an **Admin** has marked as supporting PeerFinder; shown as a badge.
+
+**Verified person**:
+A **Peer** an **Admin** has confirmed to be who they claim; shown as a badge.
+
+### Profiles
+
+**Profile**:
+A **Peer**'s public-to-Peers page introducing them, addressed by their **Username**.
+_Avoid_: User page, account page
+
+**Tag**:
+A free-form keyword describing an interest; shared by **Profiles** and peer groups.
+_Avoid_: Keyword, label
+
+**Profile Link**:
+A URL a **Peer** lists on their **Profile** pointing to themselves elsewhere (homepage, social sites).
+_Avoid_: Social profile, homepage
+
+**Peer search**:
+Finding **Peers** by matching a term against their **Tags** and **Profile** text.
+_Avoid_: User search
