@@ -54,6 +54,40 @@ _Avoid_: Social profile, homepage
 Finding **Peers** by matching a term against their **Tags** and **Profile** text.
 _Avoid_: User search
 
+### Groups
+
+**Group**:
+A set of **Peers** who meet to work on a shared topic, found and joined through PeerFinder.
+_Avoid_: Peergroup, Peer group
+
+**Owner**:
+The single **Member** responsible for a **Group**; always a **Member** of it.
+_Avoid_: Founder, Creator
+
+**Co-owner**:
+A **Member** the **Owner** has given rights to manage the **Group**.
+
+**Member**:
+A **Peer** whose **Membership** in a **Group** is approved.
+
+**Membership**:
+A **Peer**'s belonging to a **Group**; either approved or a **Join request**.
+
+**Join request**:
+A **Membership** waiting for approval by the **Owner** or a **Co-owner**.
+_Avoid_: Pending membership
+
+**Closed**:
+A **Group** that only invited **Peers** can join.
+_Avoid_: Completed
+
+**Invitation**:
+A request to a **Peer** to join a **Group**, sent by one of its **Members**.
+
+**Appointment**:
+A scheduled meeting of a **Group**.
+_Avoid_: Event, meeting
+
 ### Dashboard
 
 **Dashboard**:
