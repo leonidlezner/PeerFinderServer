@@ -53,3 +53,13 @@ _Avoid_: Social profile, homepage
 **Peer search**:
 Finding **Peers** by matching a term against their **Tags** and **Profile** text.
 _Avoid_: User search
+
+### Dashboard
+
+**Dashboard**:
+A **Peer**'s personal home page, shown after login.
+_Avoid_: Home, start page
+
+**Infocard**:
+A hint card an **Admin** writes for a **Peer** to read, which the Peer may close for good.
+_Avoid_: Banner, notice
