@@ -88,6 +88,28 @@ A request to a **Peer** to join a **Group**, sent by one of its **Members**.
 A scheduled meeting of a **Group**.
 _Avoid_: Event, meeting
 
+### Talk
+
+**Conversation**:
+A set of **Peers** exchanging **Posts**; either a **Direct conversation** or a **Group conversation**.
+_Avoid_: Chat, Talk, Thread
+
+**Direct conversation**:
+A **Conversation** a **Peer** starts with chosen **Peers**; its participants are fixed, and there is at most one per set of participants.
+
+**Group conversation**:
+The single **Conversation** of a **Group**, whose participants are its **Members**.
+
+**Post**:
+A message written in a **Conversation**.
+_Avoid_: Message, Comment
+
+**Reply**:
+A **Post** answering a top-level **Post**, within its **Thread**.
+
+**Thread**:
+A top-level **Post** together with its **Replies**.
+
 ### Dashboard
 
 **Dashboard**:
